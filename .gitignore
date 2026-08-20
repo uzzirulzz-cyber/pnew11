@@ -1,0 +1,17 @@
+# Local WordPress configuration and secrets
+wp-config.php
+.env
+.env.*
+!.env.example
+
+# Runtime and generated site data
+wp-content/uploads/
+wp-content/backuply/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/debug.log
+
+# Local tooling
+.vscode/
+.DS_Store
+Thumbs.db
